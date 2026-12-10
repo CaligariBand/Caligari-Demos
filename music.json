@@ -8,14 +8,14 @@
       "src": "Gypsy Girls Demo_<25MB.mp3"
     },
     {
-      "id": "oh-god",
-      "title": "Oh God",
-      "src": "Oh God .mp3"
-    },
-    {
       "id": "meet-that-frenchman",
       "title": "Meet That Frenchman",
       "src": "Meet That Frenchman.mp3"
+    },
+    {
+      "id": "oh-god",
+      "title": "Oh God",
+      "src": "Oh God .mp3"
     }
   ]
 }
